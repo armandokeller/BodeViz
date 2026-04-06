@@ -9,6 +9,8 @@ Com o BodeViz, você pode:
 - visualizar resposta ao degrau;
 - visualizar e interagir com polos e zeros no plano s.
 
+![screenshot](screenshot.png)
+
 ## Publico-alvo
 
 Este README e voltado para uso geral do aplicativo.
